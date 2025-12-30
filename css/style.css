@@ -1,0 +1,222 @@
+
+body{
+
+    background-color:#F7ECDE ;
+}
+h1{
+  
+     font-family: "Pacifico", cursive;
+        text-align: center; 
+        font-size: 50px;
+        color: rgb(53, 46, 40);
+        line-height: 60px;
+        font-weight: 500;
+   
+}
+
+h3{
+  
+     font-family: "Pacifico", cursive;
+        font-size: 18px !important;
+        color: rgb(53, 46, 40);
+        line-height: 50px;
+        font-weight: 500;
+   
+}
+
+
+.title{
+  position: relative;
+  display: block;
+  width: fit-content;
+       z-index: 1 !important;
+}
+.title::after{
+    content: '';
+   position: absolute;
+    width: 100%;
+    height:32%;
+    bottom: 2px;
+    left: 0;
+    right: 0;
+    background-color: #FEC260;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+    z-index: -1 !important;
+      transition: all 0.3s ease;
+}
+.title:hover::after{
+    height: 60%;
+
+}
+.dotted {
+    border-top: 2px dotted #352E28;
+    opacity: 1;
+}
+.h2Icon h2{
+      font-family: 'Righteous', cursive;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 30px;
+   
+    gap: 15px;
+
+}
+.h2Icon i{
+    
+    font-size: 25px;
+    line-height: 30px;
+}
+input{
+    border: 1px solid #818587 !important;
+}
+.gradient-text  {
+  background: linear-gradient(90deg, #40A55B  ,  #FEC260);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  }
+  .shadowInput:focus{
+    box-shadow: 0 0 8px 3px rgba(255,0,0,0.5);
+    border: 1px solid red !important;
+  }
+  .shadowInput2:focus{
+    box-shadow: 0 0 8px 3px rgba(255,255,0,0.5);
+    border: 1px solid #F5AD18 !important;
+  }
+  input::placeholder{
+    color:rgb(123, 117, 117) !important;
+    opacity: 1;
+    font-family: 'PT Sans Caption', sans-serif;
+    
+  }
+  .btnSubmit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+  }
+   .btnSubmit button{
+    font-family:'PT Sans Caption', sans-serif !important;
+    width: 160px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    color: white!important;
+    align-items: center;
+    background-color: #EF7722!important;
+    border: 1px solid #EF7722 !important;
+  }
+  .btnSubmit button:hover{
+    background-color: #ED3F27 !important;
+    border-color: #ED3F27 !important;
+  }
+  .btnSubmit button:focus{
+    background-color: white !important;
+    border-color: black !important;
+    color: #000!important;
+  }
+  .bookmarksList table th,
+  .bookmarksList table td{
+width: 25%;
+text-align: center;
+
+  }
+ .bookmarksList table,
+.bookmarksList table thead,
+.bookmarksList table tbody,
+.bookmarksList table tr,
+.bookmarksList table th,
+.bookmarksList table td {
+  background-color: white !important;
+}
+
+
+  .bookmarksList table th{
+    font-weight: 700;
+color: rgb(33, 37, 41);
+  }
+  .bookmarksList table td a{
+    text-decoration: none !important;
+    list-style: none !important;
+  }
+  .bookmarksList table td a .btnVisit {
+    
+    background-color: #a0b630 !important;
+    border: 1px solid #a0b630 !important;
+    color: white;
+   transition: all 0.5s ease;
+  }
+  button{
+    transition: all 0.5s ease;
+  }
+  .bookmarksList table td a .btnVisit:hover{
+    background-color: #809139 !important;
+    border-color: #809139 !important;
+    color: white;
+  }
+  .bookmarksList table td a .btnDelete{
+    
+    background-color: #e7172f!important;
+    border: 1px solid #e7172f !important;
+    color: white;
+  }
+
+  .bookmarksList table td a .btnDelete:hover{
+    background-color: #D30820 !important;
+    border-color: #D30820!important;
+    color: white;
+  }
+  .bookmarksList table td a button:focus{
+    color: black !important;
+    background-color: white !important;
+    border: 1px solid black !important;
+
+  }
+  #alertName .circle1,
+  #alertName .circle2,
+  #alertName .circle3
+  {
+width: 20px;
+height: 20px;
+border-radius: 50%;
+
+  }
+.circle{
+    justify-content: flex-start;
+    gap: 5px;
+}
+  #alertName .circle1
+{
+  background-color: red;
+}
+  #alertName .circle2
+{
+  background-color: orange;
+}
+  #alertName .circle3
+{
+  background-color: green;
+}
+#alertName{
+  width:35%;
+  position: fixed;
+    top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 201;
+}
+#alertName h3{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: small;
+}
+#layer{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.178);
+  z-index: 100;
+ 
+}

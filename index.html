@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="icon" href="./images2/5801789.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+   
+</head>
+<body>
+
+<search>
+
+
+  <div class="container ">
+         <div id="layer" class="d-none"></div> 
+
+   <div class=" mx-auto my-5 title mt-5">
+   <h1 >
+      Bookmarker
+    </h1>  
+   </div>
+    
+   <div class="row ">
+    <hr class="dotted col-12">
+    <div class="h2Icon gradient-text d-flex flex-row justify-content-center align-content-center mt-4 mb-3">
+  <i class="fa-solid fa-bookmark"></i> 
+  <h2>
+   
+   Bookmark your favorite sites 
+   
+    </h2>
+  <i class="fa-solid fa-bookmark"></i> 
+
+    </div>
+    <div class="col-12 mb-4 m-auto">
+      <label for="bookMark">
+        <i class="fa-solid fa-book-bookmark d-inline-block"></i>
+        <h6 class="mb-2 d-inline-block"> Site Name</h6>
+      </label>
+      <input  class=" shadowInput form-control" type="text" id="bookMark" placeholder="Bookmark Name">
+<div class="container  " >
+        <div class="alert alert-danger d-none  alert-dismissible fade show " role="alert" id="alertName">
+<div class="circle d-flex   mb-2">
+  <div class="circle1"></div>
+<div class="circle2"></div>
+<div class="circle3"></div>
+</div>
+<h3 >
+  Site Name or Url is not valid, Please follow the rules below :
+
+</h3>
+<div class="row mt-3 item ">
+  <i class="fa-solid fa-circle-arrow-right col-1 "></i>
+  <p class="col-11">
+      Site name must contain at least 3 characters
+
+</p>
+
+  <i class="fa-solid fa-circle-arrow-right col-1 "></i>
+
+
+<p class="col-11">
+  Site URL must be a valid one
+</p>
+</div>
+ <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+
+      </div>
+</div>
+    </div>
+    <div class="col-12 m-auto">
+      <label for="url">
+    <i class="fa-solid fa-link"></i>
+        <h6 class="mb-2 d-inline-block"> Site URL</h6>
+      </label>
+      <input  class=" shadowInput2 form-control" type="url" id="url" placeholder="Bookmark URL">
+    </div>
+   
+
+   </div>
+   <div class="btnSubmit mt-4 mb-4 ">
+   <button onclick="  addBook()" type="button" class="btn ">Submit</button> 
+   </div>
+   <hr class="dotted col-13 mx-auto my-3">
+    <div class="bookmarksList mt-4 mb-5 col-12 m-auto"  >
+      <table class="table   " >
+<thead>
+    <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+</thead>  
+<tbody id="tableBody">
+
+</tbody>     
+      </table>
+  </div>
+  </div>
+</search>
+
+
+
+
+    
+
+
+
+  <script src="./javascript/java.js"></script>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
